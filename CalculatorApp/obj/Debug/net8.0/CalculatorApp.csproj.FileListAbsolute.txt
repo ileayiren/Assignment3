@@ -1,0 +1,14 @@
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\bin\Debug\net8.0\CalculatorApp.exe
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\bin\Debug\net8.0\CalculatorApp.deps.json
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\bin\Debug\net8.0\CalculatorApp.runtimeconfig.json
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\bin\Debug\net8.0\CalculatorApp.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\bin\Debug\net8.0\CalculatorApp.pdb
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.AssemblyInfoInputs.cache
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.AssemblyInfo.cs
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\refint\CalculatorApp.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.pdb
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\CalculatorApp.genruntimeconfig.cache
+C:\Users\iren-\RiderProjects\ShapesLibrary\CalculatorApp\obj\Debug\net8.0\ref\CalculatorApp.dll

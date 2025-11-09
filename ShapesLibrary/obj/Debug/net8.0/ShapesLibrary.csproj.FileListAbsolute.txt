@@ -1,0 +1,11 @@
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.deps.json
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.pdb
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.AssemblyInfoInputs.cache
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.AssemblyInfo.cs
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.csproj.CoreCompileInputs.cache
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\refint\ShapesLibrary.dll
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.pdb
+C:\Users\iren-\RiderProjects\ShapesLibrary\ShapesLibrary\obj\Debug\net8.0\ref\ShapesLibrary.dll
